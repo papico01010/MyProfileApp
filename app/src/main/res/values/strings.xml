@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">자기소개</string>
+    <string name="profile_avatar_desc">강민서 프로필 사진</string>
+    <string name="greeting_badge">HELLO, WORLD!</string>
+    <string name="user_name">강민서</string>
+    <string name="label_department">학과</string>
+    <string name="user_department">컴퓨터공학과</string>
+    <string name="label_interests">관심 분야</string>
+    <string name="interest_ai">인공지능</string>
+    <string name="interest_app_dev">앱 개발</string>
+    <string name="default_interests">인공지능, 앱 개발</string>
+    <string name="button_greet">인사하기</string>
+    <string name="greeting_message">반갑습니다!</string>
+    <string name="greeting_sub_message">함께 멋진 프로젝트를 만들어봐요.</string>
+    <string name="button_dream">나의 꿈</string>
+    <string name="dream_title">나의 꿈</string>
+    <string name="dream_message">공기업 전산직을 목표로 하고 있습니다</string>
+    <string name="button_hobby">나의 취미</string>
+    <string name="hobby_title">나의 취미</string>
+    <string name="hobby_message">저의 취미는 그림 그리기 입니다</string>
+    <string name="button_edit_profile">프로필 수정</string>
+    <string name="button_delete_profile">프로필 삭제</string>
+    <string name="edit_dialog_title">프로필 수정</string>
+    <string name="edit_dialog_subtitle">저장된 정보는 기기에 안전하게 보관됩니다</string>
+    <string name="field_name_label">이름</string>
+    <string name="field_department_label">학과</string>
+    <string name="field_interests_label">관심 분야 (쉼표로 구분)</string>
+    <string name="field_dream_label">나의 꿈</string>
+    <string name="button_save">저장</string>
+    <string name="button_cancel">취소</string>
+    <string name="status_saved_badge">저장된 프로필</string>
+    <string name="status_default_badge">기본 프로필</string>
+    <string name="validation_required_fields">이름, 학과, 관심 분야, 나의 꿈을 모두 입력해 주세요.</string>
+</resources>
