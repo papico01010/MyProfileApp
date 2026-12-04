@@ -1,0 +1,6 @@
+{
+  "name": "자기소개",
+  "description": "강민서(컴퓨터공학과)의 간단한 Kotlin & Jetpack Compose 자기소개 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
